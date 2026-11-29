@@ -1,0 +1,11 @@
+{
+  // Markdown preview (Ctrl+Shift+V) — default is 14
+  "markdown.preview.fontSize": 18,
+  "markdown.preview.lineHeight": 1.7,
+
+  // Editing .md files as source — default is 14
+  "[markdown]": {
+    "editor.fontSize": 17,
+    "editor.wordWrap": "on"
+  }
+}
